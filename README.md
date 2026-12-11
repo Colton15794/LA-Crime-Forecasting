@@ -2,7 +2,7 @@
 
 Predicting next week's crime count in each of Los Angeles's 21 police areas using five years of public LAPD crime data.
 
-**Individual project for CSCI 3360 (Data Science), University of Georgia.** Code was written with help from an AI coding assistant; I guided the methods and wrote the interpretation of each result.
+**Individual project.** Code was written with help from an AI coding assistant; I guided the methods and wrote the interpretation of each result.
 
 ## Data
 
